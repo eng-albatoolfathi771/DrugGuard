@@ -1,6 +1,2 @@
 streamlit
-easyocr
-opencv-python-headless
-pandas
-scikit-learn
-pillow
+Pillow
